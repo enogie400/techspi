@@ -60,13 +60,14 @@ export default {
                     DEFAULT: 'hsl(var(--card))',
                     foreground: 'hsl(var(--card-foreground))'
                 },
-                education: {
-                    blue: 'hsl(var(--education-blue))',
-                    green: 'hsl(var(--education-green))'
+                neon: {
+                    blue: 'hsl(var(--neon-blue))',
+                    cyan: 'hsl(var(--neon-cyan))',
+                    purple: 'hsl(var(--neon-purple))'
                 },
-                success: 'hsl(var(--success))',
-                warning: 'hsl(var(--warning))',
-                info: 'hsl(var(--info))',
+                tech: {
+                    dark: 'hsl(var(--tech-dark))'
+                },
                 sidebar: {
                     DEFAULT: 'hsl(var(--sidebar-background))',
                     background: 'hsl(var(--sidebar-background))',
